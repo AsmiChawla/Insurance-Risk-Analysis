@@ -1,6 +1,6 @@
 # Insurance-Risk-Analysis
 An insurance risk analysis project focused on evaluating potential risks, assessing risk exposure, analyzing insurance-related data, and understanding factors influencing claims and financial losses. Applies analytical techniques to support informed risk assessment and insurance decision-making.
-<img src="" alt="Image Description" width="600">
+<img src="" alt=https://github.com/AsmiChawla/Insurance-Risk-Analysis/blob/2db08d22b85ad67654eb91a150b89f04dae9aa7b/DashBoard%20SS.png"Image Description" width="600">
 
 <div align="center">
 
